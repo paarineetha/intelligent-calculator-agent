@@ -31,17 +31,7 @@ The project integrates a local Python MCP server with ChatGPT through an OpenAI 
 
 ## System Architecture
 
-```mermaid
-flowchart TD
-    A[User] --> B[ChatGPT]
-    B <--> C[OpenAI Tunnel]
-    C <--> D[FastMCP Server]
-    D <--> E[LangChain Agent]
-    E <--> F[Groq GPT-OSS-20B]
-    E <--> G[Addition Tool]
-    E <--> H[Tree Distance Tool]
-    I[Google Colab Agent] --> J[LangSmith Tracing]
-```
+![System Architecture](architecture.png)
 
 ## Project Structure
 
