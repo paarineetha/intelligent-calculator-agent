@@ -1,0 +1,4 @@
+langchain>=1,<2
+langchain-groq<2
+mcp>=1.28,<2
+langsmith
