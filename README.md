@@ -40,8 +40,14 @@ intelligent-calculator-agent/
 ├── intelligent_calculator.ipynb
 ├── calculator_mcp_server.py
 ├── requirements.txt
+├── architecture.png
 ├── README.md
-└── .gitignore
+├── .gitignore
+└── results/
+    ├── colab-results.png
+    ├── fresh-test.jpeg
+    ├── langsmith-traces.jpeg
+    └── mcp-inspector.jpeg
 ```
 
 ## Calculator Tools
@@ -147,6 +153,35 @@ Successfully recorded traces:
 - Credentials are not hardcoded into source files.
 - The local server listens on the loopback interface by default.
 - ChatGPT connectivity uses an authorized OpenAI tunnel.
+
+
+## Project Demonstration
+
+### 1. Google Colab - Calculator Execution
+
+Demonstrates intelligent tool selection, mathematical calculations and missing-input handling.
+
+![Colab Results](results/colab-results.png)
+
+### 2. Fresh Addition Test
+
+Validates the agent's ability to solve a new mathematical word problem using the addition tool.
+
+![Fresh Test](results/fresh-test.jpeg)
+
+### 3. LangSmith - Agent Observability
+
+Displays successful execution traces and response latencies in the Local environment.
+
+![LangSmith Traces](results/langsmith-traces.jpeg)
+
+### 4. MCP Inspector - Tool Execution
+
+Demonstrates successful MCP server connectivity and calculator tool execution.
+
+![MCP Inspector](results/mcp-inspector.jpeg)
+
+
 
 ## Future Enhancements
 
